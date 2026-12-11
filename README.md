@@ -31,3 +31,7 @@ Kandidat step 3 dipilih dari DIAGNOSIS, dan diagnosis ≠ UKK. Wajib diverifikas
 yang terlihat). Data terverifikasi hanya masuk TRAIN; test set tidak berubah.
 
 EfloScan adalah alat belajar, bukan alat diagnosis.
+
+## Tim
+- Muhammad Reypha Alivio: EfloScan v1 dan v2 (pipeline data, training model EfficientNet-B0, Grad-CAM, aplikasi Gradio awal)
+- Ricardo Bryan Nitbani: upgrade v3 (data DermaCon-IN, weak label kelas langka, web UI baru + galeri UKK)
